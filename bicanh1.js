@@ -1,10 +1,10 @@
 // ==UserScript==
 // @name         HoatHinh3D
-// @namespace    https://hoathinh3d.id/
+// @namespace    https://hoathinh3d.si/
 // @version      2.5.0
 // @description  Điều khiển
 // @author       God
-// @match        https://hoathinh3d.id/game/*
+// @match        https://hoathinh3d.si/game/*
 // @match        https://*.hoathinh3d.id/game/*
 // @match        https://hoathinh3d.pw/game/*
 // @match        https://*.hoathinh3d.pw/game/*
